@@ -1,4 +1,4 @@
-// Blibliotecas
+// Blibliotecas e Frameworks
 import { test, expect } from '@playwright/test'
 
 // Funções ou Métodos
